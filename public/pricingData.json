@@ -1,0 +1,38 @@
+[
+  {
+    "id": "plan-001",
+    "name": "Basic-Plan",
+    "price": "$29/month",
+    "description": "Perfect for beginners who want to kickstart their fitness journey.",
+    "features": [
+      "Access to gym floor",
+      "Locker room access",
+      "2 group classes/month"
+    ]
+  },
+  {
+    "id": "plan-002",
+    "name": "Pro-Plan",
+    "price": "$59/month",
+    "description": "Ideal for fitness enthusiasts looking to level up their training.",
+    "features": [
+      "Everything in Basic",
+      "Unlimited group classes",
+      "Personal trainer (1/month)",
+      "Nutrition guide"
+    ]
+  },
+  {
+    "id": "plan-003",
+    "name": "Elite-Plan",
+    "price": "$99/month",
+    "description": "The ultimate package for those who are serious about their health and performance.",
+    "features": [
+      "Everything in Pro",
+      "Unlimited personal training",
+      "Diet & meal planning",
+      "Priority booking",
+      "Spa & sauna access"
+    ]
+  }
+]
